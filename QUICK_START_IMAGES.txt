@@ -1,0 +1,66 @@
+═══════════════════════════════════════════════════════════════
+  QUICK START: Adding Images to Your Jewelry Store System
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Create the Images Folder
+─────────────────────────────────
+Create a folder named "images" in your project directory:
+  Jewelry/
+  └── images/
+
+STEP 2: Create Subfolders (Optional but Recommended)
+────────────────────────────────────────────────────
+  images/
+  ├── jewelry-items/    (for jewelry product images)
+  └── icons/            (for icons, if needed)
+
+STEP 3: Download Images
+────────────────────────
+Go to these FREE websites and download images:
+
+  ✓ Unsplash.com - Search: "jewelry", "diamond ring", "gold necklace"
+  ✓ Pexels.com - Search: "jewelry store", "diamond"
+  ✓ Pixabay.com - Search: "jewelry", "gemstone"
+
+IMPORTANT: Save images with these exact names:
+  ┌─────────────────────────────────────────┐
+  │ images/logo.png                         │
+  │ images/jewelry-items/ring.jpg           │
+  │ images/jewelry-items/necklace.jpg       │
+  │ images/jewelry-items/bracelet.jpg       │
+  │ images/jewelry-items/earring.jpg        │
+  │ images/jewelry-items/watch.jpg          │
+  │ images/jewelry-items/other.jpg          │
+  └─────────────────────────────────────────┘
+
+STEP 4: That's It!
+──────────────────
+The system will automatically:
+  ✓ Use your images if they exist
+  ✓ Show emoji fallbacks if images are missing
+  ✓ Work perfectly either way!
+
+═══════════════════════════════════════════════════════════════
+  RECOMMENDED IMAGE SIZES
+═══════════════════════════════════════════════════════════════
+
+  Logo:           200x200px  (PNG with transparent background)
+  Jewelry Items:  400x400px  (JPG format)
+  Backgrounds:    1920x1080px (JPG format)
+
+═══════════════════════════════════════════════════════════════
+  TIPS
+═══════════════════════════════════════════════════════════════
+
+  • Use PNG for logos (supports transparency)
+  • Use JPG for photos (smaller file size)
+  • Compress images at TinyPNG.com before uploading
+  • Keep file sizes under 500KB for fast loading
+  • Use lowercase filenames with hyphens (e.g., "diamond-ring.jpg")
+
+═══════════════════════════════════════════════════════════════
+
+The system is already configured! Just add your images and they'll
+appear automatically. If images are missing, emoji icons will show
+instead - so your system works perfectly either way!
+

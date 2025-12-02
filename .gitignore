@@ -1,0 +1,14 @@
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# PHP / composer (if added later)
+vendor/
+
+# Env / secrets
+.env
